@@ -1,0 +1,6 @@
+@CRUD_WEBAPI_ADONET_HostAddress = http://localhost:5083
+
+GET {{CRUD_WEBAPI_ADONET_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###
